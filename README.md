@@ -33,7 +33,8 @@ Modules will be added progressively as part of the CNCF Project Focus series.
 This repository provides **learning materials and reference implementations**. Always review and adapt code to your specific requirements before using in production.
 
 ### Medium related articles
-*Coming soon*
+
+- [Cilium: Eliminating the Hidden Network Overhead in Kubernetes](https://medium.com/aws-in-plain-english/cilium-eliminating-the-hidden-network-overhead-in-kubernetes-cfa6ac10d084)
 
 ## License
 This repository is licensed under Creative Commons Attribution-ShareAlike 4.0 International License.
