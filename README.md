@@ -36,10 +36,10 @@ This repository provides **learning materials and reference implementations**. A
 
 - [Cilium: Eliminating the Hidden Network Overhead in Kubernetes](https://medium.com/aws-in-plain-english/cilium-eliminating-the-hidden-network-overhead-in-kubernetes-cfa6ac10d084)
 
-## License
-This repository is licensed under Creative Commons Attribution-ShareAlike 4.0 International License.
+## Licenses
+Code (manifests, scripts, configuration) is licensed under the [Apache License 2.0](./LICENSE). Documentation and the carousel are licensed under [CC BY-SA 4.0](./LICENSE-content).
 
-[![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://www.apache.org/licenses/LICENSE-2.0) [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
 
 ## 👤 Author
 
